@@ -468,23 +468,142 @@
       animateCounters();
     }
 
-    // Touch support for mobile factory gallery item captions
-    const factoryItems = factoriesSection.querySelectorAll('.factory-item');
-    factoryItems.forEach((item) => {
-      item.addEventListener('click', function () {
-        const isActive = this.classList.contains('is-active');
-        factoryItems.forEach((it) => it.classList.remove('is-active'));
-        if (!isActive) {
-          this.classList.add('is-active');
+    // ========================================================================
+    // MASTER-DETAIL PHOTO ALBUM GALLERY CONTROLLER
+    // ========================================================================
+    const gallerySplit = factoriesSection.querySelector('#factory-split-gallery');
+    if (gallerySplit) {
+      const masterImg = gallerySplit.querySelector('#factory-master-img');
+      const masterTitle = gallerySplit.querySelector('#factory-master-title');
+      const masterDesc = gallerySplit.querySelector('#factory-master-desc');
+      const prevBtn = gallerySplit.querySelector('#factory-prev-btn');
+      const nextBtn = gallerySplit.querySelector('#factory-next-btn');
+      const filterBtns = gallerySplit.querySelectorAll('.factory-filter-btn');
+      const albumItems = Array.from(gallerySplit.querySelectorAll('.factory-album-item, .factory-detail-item'));
+      const albumGrid = gallerySplit.querySelector('#factory-album-grid, #factory-detail-list');
+
+      const deptDescriptions = {
+        'spinning': 'State-of-the-art ring spinning and yarn preparation facilities delivering consistent count, tensile strength, and ultra-fine yarn uniformity for luxury fabrics.',
+        'weaving': 'Advanced high-speed air-jet looms and knitting units engineered for precision shirting and durable bottom-weight fabrics.',
+        'garment': 'Comprehensive apparel assembly, specialized detailing, and precision sewing lines adhering to global compliance and craftsmanship standards.',
+        'finishing': 'Continuous finishing ranges, chemical pad stenters, and comprehensive laboratory inspection ensuring exceptional fabric feel and durability.'
+      };
+
+      function getVisibleItems() {
+        return albumItems.filter((item) => !item.classList.contains('is-hidden'));
+      }
+
+      function stepFacility(delta) {
+        const visible = getVisibleItems();
+        if (!visible.length) return;
+        const currentActive = albumItems.find((it) => it.classList.contains('is-active'));
+        let idx = visible.indexOf(currentActive);
+        if (idx === -1) idx = 0;
+        idx = (idx + delta + visible.length) % visible.length;
+        selectFacility(visible[idx], true);
+      }
+
+      function selectFacility(item, shouldScroll = true) {
+        if (!item) return;
+
+        // Active state classes and aria
+        albumItems.forEach((it) => {
+          const isMatch = it === item;
+          it.classList.toggle('is-active', isMatch);
+          it.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+        });
+
+        // Extract metadata
+        const src = item.getAttribute('data-src');
+        const dept = item.getAttribute('data-dept');
+        const filterGroup = item.getAttribute('data-filter-group') || 'spinning';
+        const desc = deptDescriptions[filterGroup] || deptDescriptions['spinning'];
+
+        // Master Image Transition (come in on right)
+        if (masterImg) {
+          masterImg.classList.add('is-transitioning');
+          setTimeout(() => {
+            masterImg.src = src;
+            masterImg.alt = dept;
+            masterImg.classList.remove('is-transitioning');
+          }, 140);
+        }
+
+        // Update Master Caption (Department Headline & Description)
+        if (masterTitle) {
+          masterTitle.textContent = dept;
+        }
+        if (masterDesc) {
+          masterDesc.textContent = desc;
+        }
+
+        // Auto-scroll album thumbnail into view if requested
+        if (shouldScroll && albumGrid) {
+          item.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      }
+
+      // Prev & Next Buttons (if present)
+      if (prevBtn) {
+        prevBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          stepFacility(-1);
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          stepFacility(1);
+        });
+      }
+
+      // Filter Buttons
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', function () {
+          const filterGroup = this.getAttribute('data-filter');
+          filterBtns.forEach((b) => b.classList.toggle('is-active', b === this));
+
+          albumItems.forEach((it) => {
+            const itGroup = it.getAttribute('data-filter-group');
+            const matches = filterGroup === 'all' || itGroup === filterGroup;
+            it.classList.toggle('is-hidden', !matches);
+          });
+
+          // If the currently active item is filtered out, select the first visible item
+          const visible = getVisibleItems();
+          const currentActive = albumItems.find((it) => it.classList.contains('is-active'));
+          if (visible.length && (!currentActive || !visible.includes(currentActive))) {
+            selectFacility(visible[0], true);
+          }
+        });
+      });
+
+      // Album Item Click & Enter/Space Selection
+      albumItems.forEach((item) => {
+        item.addEventListener('click', function () {
+          selectFacility(this, false);
+        });
+
+        item.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectFacility(this, false);
+          }
+        });
+      });
+
+      // Keyboard arrow navigation on gallery
+      gallerySplit.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          stepFacility(-1);
+        } else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+          e.preventDefault();
+          stepFacility(1);
         }
       });
-    });
-
-    document.addEventListener('click', function (e) {
-      if (!e.target.closest('.factory-item')) {
-        factoryItems.forEach((it) => it.classList.remove('is-active'));
-      }
-    });
+    }
   }
 
   // ==========================================================================

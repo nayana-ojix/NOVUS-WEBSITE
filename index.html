@@ -173,42 +173,45 @@
       <div class="about-image-overlay" aria-hidden="true"></div>
     </div>
 
-    <div class="about-container">
-      <!-- Left Column: Headlines -->
-      <div class="about-headlines-col" role="tablist" aria-label="About Us Categories">
-        <button type="button" class="about-headline is-active" id="tab-who-we-are" role="tab"
-          aria-selected="true" aria-controls="panel-who-we-are" data-index="0">
-          Who We Are
-        </button>
-        <button type="button" class="about-headline" id="tab-what-we-do" role="tab"
-          aria-selected="false" aria-controls="panel-what-we-do" data-index="1">
-          What We Do
-        </button>
-        <button type="button" class="about-headline" id="tab-our-capability" role="tab"
-          aria-selected="false" aria-controls="panel-our-capability" data-index="2">
-          Our Capability
-        </button>
-      </div>
+    <!-- The Rectangular Translucent Slab Layer -->
+    <div class="about-slab">
+      <div class="about-container">
+        <!-- Left Column: Headlines -->
+        <div class="about-headlines-col" role="tablist" aria-label="About Us Categories">
+          <button type="button" class="about-headline is-active" id="tab-who-we-are" role="tab"
+            aria-selected="true" aria-controls="panel-who-we-are" data-index="0">
+            Who We Are
+          </button>
+          <button type="button" class="about-headline" id="tab-what-we-do" role="tab"
+            aria-selected="false" aria-controls="panel-what-we-do" data-index="1">
+            What We Do
+          </button>
+          <button type="button" class="about-headline" id="tab-our-capability" role="tab"
+            aria-selected="false" aria-controls="panel-our-capability" data-index="2">
+            Our Capability
+          </button>
+        </div>
 
-      <!-- Right Column: Information -->
-      <div class="about-content-col">
-        <div class="about-panel is-active" id="panel-who-we-are" role="tabpanel"
-          aria-labelledby="tab-who-we-are" data-index="0">
-          <p class="about-description">
-            NOVUS is an R&amp;D and global marketing company focused on advancing the apparel industry through science, technology and engineering.
-          </p>
-        </div>
-        <div class="about-panel" id="panel-what-we-do" role="tabpanel"
-          aria-labelledby="tab-what-we-do" data-index="1">
-          <p class="about-description">
-            We bring together scientific thinking, technological innovation and engineering expertise to develop smarter, more effective apparel solutions.
-          </p>
-        </div>
-        <div class="about-panel" id="panel-our-capability" role="tabpanel"
-          aria-labelledby="tab-our-capability" data-index="2">
-          <p class="about-description">
-            From initial design to finished product, we deliver integrated apparel solutions, connecting creativity, technical expertise and execution.
-          </p>
+        <!-- Right Column: Information -->
+        <div class="about-content-col">
+          <div class="about-panel is-active" id="panel-who-we-are" role="tabpanel"
+            aria-labelledby="tab-who-we-are" data-index="0">
+            <p class="about-description">
+              NOVUS is an R&amp;D and global marketing company focused on advancing the apparel industry through science, technology and engineering.
+            </p>
+          </div>
+          <div class="about-panel" id="panel-what-we-do" role="tabpanel"
+            aria-labelledby="tab-what-we-do" data-index="1">
+            <p class="about-description">
+              We bring together scientific thinking, technological innovation and engineering expertise to develop smarter, more effective apparel solutions.
+            </p>
+          </div>
+          <div class="about-panel" id="panel-our-capability" role="tabpanel"
+            aria-labelledby="tab-our-capability" data-index="2">
+            <p class="about-description">
+              From initial design to finished product, we deliver integrated apparel solutions, connecting creativity, technical expertise and execution.
+            </p>
+          </div>
         </div>
       </div>
     </div>
@@ -527,391 +530,336 @@
       </div>
     </div>
 
-    <!-- Factory Photograph Gallery (Continuously moving Left to Right) -->
-    <div class="factories-gallery-viewport">
-      <div class="factories-gallery-track">
+                <!-- Master-Detail Split Gallery for Factories -->
+    <div class="factory-gallery-split" id="factory-split-gallery" aria-label="Factory Facilities Master-Detail Gallery">
+      
+      <!-- Column 1: Photo Album Selector Panel (Left) -->
+      <div class="factory-detail-column">
+        <div class="factory-detail-card">
+          
+          <!-- Header & Category Filters -->
+          <div class="factory-detail-header">
+            <div class="factory-detail-header-top">
+              <span class="factory-detail-header-title">FACILITY ALBUM</span>
+            </div>
 
-        <!-- Set 1: Full Original Factory Photographs -->
-        <div class="factories-gallery-group">
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/1.jpg" alt="Ring Spinning Frames" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Ring Spinning Frames</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/2.jpg" alt="Yarn Spindles & Bobbins" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Yarn Spindles & Bobbins</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/3.jpg" alt="Carding & Sliver Drawing" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Carding & Sliver Drawing</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/4.jpg" alt="Fiber Blowroom & Carding" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Fiber Blowroom & Carding</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/5.jpg" alt="Apparel Quality Assurance" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Apparel Quality Assurance</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/6.jpg" alt="Drawing Frames & Sliver Cans" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Drawing Frames & Sliver Cans</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/7.jpg" alt="Automated Bale Plucker" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Automated Bale Plucker</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/8.jpg" alt="Combing & Sliver Preparation" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Combing & Sliver Preparation</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/9.jpg" alt="Ring Spinning Unit" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Ring Spinning Unit</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/10.jpg" alt="Garment Manufacturing Floor" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Garment Manufacturing Floor</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/11.jpg" alt="High-Speed Weaving Looms" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">High-Speed Weaving Looms</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/12.jpg" alt="Apparel Sewing Line" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Apparel Sewing Line</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/13.jpg" alt="Fabric Quality Inspection" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Fabric Quality Inspection</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/14.jpg" alt="Garment Assembly Workstations" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Garment Assembly Workstations</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/15.jpg" alt="Textile Processing Range" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Textile Processing Range</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/16.jpg" alt="High-Speed Warping Creel" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">High-Speed Warping Creel</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/17.jpg" alt="Apparel Sewing & Pressing Line" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Apparel Sewing & Pressing Line</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/18.jpg" alt="Finished Garment Sorting" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Finished Garment Sorting</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/19.jpg" alt="Circular Knitting Machinery" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Circular Knitting Machinery</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/20.jpg" alt="Warp Beam Sizing" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Warp Beam Sizing</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/21.jpg" alt="Apparel Assembly Hall" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Apparel Assembly Hall</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/22.jpg" alt="Continuous Finishing Range" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Continuous Finishing Range</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/23.jpg" alt="Fabric Finishing Range" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Fabric Finishing Range</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/24.jpg" alt="Fabric Washing & Finishing" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Fabric Washing & Finishing</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/25.jpg" alt="Warp Sizing Unit" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Warp Sizing Unit</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/26.jpg" alt="Warping & Preparation Floor" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Warping & Preparation Floor</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/27.jpg" alt="Yarn Dyeing & Vessels" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Yarn Dyeing & Vessels</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/28.jpg" alt="Multi-Color Bobbin Creel" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Multi-Color Bobbin Creel</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/29.jpg" alt="Yarn Winding & Twisting" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Yarn Winding & Twisting</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/30.jpg" alt="Automated Weaving Loom" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Automated Weaving Loom</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="0">
-            <img src="/images/factories/31.jpg" alt="Logistics & Dispatch" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Logistics & Dispatch</span>
-            </figcaption>
-          </figure>
+            <div class="factory-filter-bar" role="tablist" aria-label="Facility Categories">
+              <button type="button" class="factory-filter-btn is-active" data-filter="all">All</button>
+              <button type="button" class="factory-filter-btn" data-filter="spinning">Spinning</button>
+              <button type="button" class="factory-filter-btn" data-filter="weaving">Weaving</button>
+              <button type="button" class="factory-filter-btn" data-filter="garment">Garment</button>
+              <button type="button" class="factory-filter-btn" data-filter="finishing">Finishing</button>
+            </div>
+          </div>
+
+          <!-- Album Thumbnail Grid (Pure Photos in Album Format) -->
+          <div class="factory-album-grid" id="factory-album-grid" role="listbox" aria-label="Facility Photo Album">
+            <button type="button" class="factory-album-item is-active" role="option" aria-selected="true"
+                    data-index="0"
+                    data-id="1"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/1.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/1.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="1"
+                    data-id="2"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/2.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/2.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="2"
+                    data-id="3"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/3.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/3.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="3"
+                    data-id="4"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/4.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/4.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="4"
+                    data-id="5"
+                    data-dept="Garment & Sewing"
+                    data-filter-group="garment"
+                    data-src="/images/factories/5.jpg"
+                    aria-label="View Garment & Sewing facility photo">
+              <img src="/images/factories/5.jpg" alt="Garment & Sewing" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="5"
+                    data-id="6"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/6.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/6.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="6"
+                    data-id="7"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/7.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/7.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="7"
+                    data-id="8"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/8.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/8.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="8"
+                    data-id="9"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/9.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/9.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="9"
+                    data-id="10"
+                    data-dept="Garment & Sewing"
+                    data-filter-group="garment"
+                    data-src="/images/factories/10.jpg"
+                    aria-label="View Garment & Sewing facility photo">
+              <img src="/images/factories/10.jpg" alt="Garment & Sewing" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="10"
+                    data-id="11"
+                    data-dept="Weaving & Knitting"
+                    data-filter-group="weaving"
+                    data-src="/images/factories/11.jpg"
+                    aria-label="View Weaving & Knitting facility photo">
+              <img src="/images/factories/11.jpg" alt="Weaving & Knitting" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="11"
+                    data-id="12"
+                    data-dept="Garment & Sewing"
+                    data-filter-group="garment"
+                    data-src="/images/factories/12.jpg"
+                    aria-label="View Garment & Sewing facility photo">
+              <img src="/images/factories/12.jpg" alt="Garment & Sewing" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="12"
+                    data-id="13"
+                    data-dept="Finishing & Quality"
+                    data-filter-group="finishing"
+                    data-src="/images/factories/13.jpg"
+                    aria-label="View Finishing & Quality facility photo">
+              <img src="/images/factories/13.jpg" alt="Finishing & Quality" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="13"
+                    data-id="14"
+                    data-dept="Garment & Sewing"
+                    data-filter-group="garment"
+                    data-src="/images/factories/14.jpg"
+                    aria-label="View Garment & Sewing facility photo">
+              <img src="/images/factories/14.jpg" alt="Garment & Sewing" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="14"
+                    data-id="15"
+                    data-dept="Finishing & Quality"
+                    data-filter-group="finishing"
+                    data-src="/images/factories/15.jpg"
+                    aria-label="View Finishing & Quality facility photo">
+              <img src="/images/factories/15.jpg" alt="Finishing & Quality" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="15"
+                    data-id="16"
+                    data-dept="Weaving & Knitting"
+                    data-filter-group="weaving"
+                    data-src="/images/factories/16.jpg"
+                    aria-label="View Weaving & Knitting facility photo">
+              <img src="/images/factories/16.jpg" alt="Weaving & Knitting" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="16"
+                    data-id="17"
+                    data-dept="Garment & Sewing"
+                    data-filter-group="garment"
+                    data-src="/images/factories/17.jpg"
+                    aria-label="View Garment & Sewing facility photo">
+              <img src="/images/factories/17.jpg" alt="Garment & Sewing" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="17"
+                    data-id="18"
+                    data-dept="Garment & Sewing"
+                    data-filter-group="garment"
+                    data-src="/images/factories/18.jpg"
+                    aria-label="View Garment & Sewing facility photo">
+              <img src="/images/factories/18.jpg" alt="Garment & Sewing" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="18"
+                    data-id="19"
+                    data-dept="Weaving & Knitting"
+                    data-filter-group="weaving"
+                    data-src="/images/factories/19.jpg"
+                    aria-label="View Weaving & Knitting facility photo">
+              <img src="/images/factories/19.jpg" alt="Weaving & Knitting" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="19"
+                    data-id="20"
+                    data-dept="Weaving & Knitting"
+                    data-filter-group="weaving"
+                    data-src="/images/factories/20.jpg"
+                    aria-label="View Weaving & Knitting facility photo">
+              <img src="/images/factories/20.jpg" alt="Weaving & Knitting" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="20"
+                    data-id="21"
+                    data-dept="Garment & Sewing"
+                    data-filter-group="garment"
+                    data-src="/images/factories/21.jpg"
+                    aria-label="View Garment & Sewing facility photo">
+              <img src="/images/factories/21.jpg" alt="Garment & Sewing" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="21"
+                    data-id="22"
+                    data-dept="Finishing & Quality"
+                    data-filter-group="finishing"
+                    data-src="/images/factories/22.jpg"
+                    aria-label="View Finishing & Quality facility photo">
+              <img src="/images/factories/22.jpg" alt="Finishing & Quality" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="22"
+                    data-id="23"
+                    data-dept="Finishing & Quality"
+                    data-filter-group="finishing"
+                    data-src="/images/factories/23.jpg"
+                    aria-label="View Finishing & Quality facility photo">
+              <img src="/images/factories/23.jpg" alt="Finishing & Quality" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="23"
+                    data-id="24"
+                    data-dept="Finishing & Quality"
+                    data-filter-group="finishing"
+                    data-src="/images/factories/24.jpg"
+                    aria-label="View Finishing & Quality facility photo">
+              <img src="/images/factories/24.jpg" alt="Finishing & Quality" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="24"
+                    data-id="25"
+                    data-dept="Weaving & Knitting"
+                    data-filter-group="weaving"
+                    data-src="/images/factories/25.jpg"
+                    aria-label="View Weaving & Knitting facility photo">
+              <img src="/images/factories/25.jpg" alt="Weaving & Knitting" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="25"
+                    data-id="26"
+                    data-dept="Weaving & Knitting"
+                    data-filter-group="weaving"
+                    data-src="/images/factories/26.jpg"
+                    aria-label="View Weaving & Knitting facility photo">
+              <img src="/images/factories/26.jpg" alt="Weaving & Knitting" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="26"
+                    data-id="27"
+                    data-dept="Finishing & Quality"
+                    data-filter-group="finishing"
+                    data-src="/images/factories/27.jpg"
+                    aria-label="View Finishing & Quality facility photo">
+              <img src="/images/factories/27.jpg" alt="Finishing & Quality" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="27"
+                    data-id="28"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/28.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/28.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="28"
+                    data-id="29"
+                    data-dept="Spinning & Yarn"
+                    data-filter-group="spinning"
+                    data-src="/images/factories/29.jpg"
+                    aria-label="View Spinning & Yarn facility photo">
+              <img src="/images/factories/29.jpg" alt="Spinning & Yarn" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="29"
+                    data-id="30"
+                    data-dept="Weaving & Knitting"
+                    data-filter-group="weaving"
+                    data-src="/images/factories/30.jpg"
+                    aria-label="View Weaving & Knitting facility photo">
+              <img src="/images/factories/30.jpg" alt="Weaving & Knitting" class="album-thumb-img" loading="lazy">
+            </button>
+            <button type="button" class="factory-album-item" role="option" aria-selected="false"
+                    data-index="30"
+                    data-id="31"
+                    data-dept="Finishing & Quality"
+                    data-filter-group="finishing"
+                    data-src="/images/factories/31.jpg"
+                    aria-label="View Finishing & Quality facility photo">
+              <img src="/images/factories/31.jpg" alt="Finishing & Quality" class="album-thumb-img" loading="lazy">
+            </button>
+          </div>
+
         </div>
-
-        <!-- Set 2: Duplicate Set for Seamless Infinite Loop -->
-        <div class="factories-gallery-group" aria-hidden="true">
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/1.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Ring Spinning Frames</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/2.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Yarn Spindles & Bobbins</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/3.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Carding & Sliver Drawing</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/4.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Fiber Blowroom & Carding</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/5.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Apparel Quality Assurance</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/6.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Drawing Frames & Sliver Cans</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/7.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Automated Bale Plucker</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/8.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Combing & Sliver Preparation</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/9.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Ring Spinning Unit</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/10.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Garment Manufacturing Floor</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/11.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">High-Speed Weaving Looms</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/12.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Apparel Sewing Line</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/13.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Fabric Quality Inspection</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/14.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Garment Assembly Workstations</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/15.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Textile Processing Range</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/16.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">High-Speed Warping Creel</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/17.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Apparel Sewing & Pressing Line</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/18.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Finished Garment Sorting</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/19.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Circular Knitting Machinery</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/20.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Warp Beam Sizing</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/21.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Apparel Assembly Hall</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/22.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Continuous Finishing Range</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/23.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Fabric Finishing Range</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/24.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Fabric Washing & Finishing</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/25.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Warp Sizing Unit</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/26.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Warping & Preparation Floor</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/27.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Yarn Dyeing & Vessels</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/28.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Multi-Color Bobbin Creel</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/29.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Yarn Winding & Twisting</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/30.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Automated Weaving Loom</span>
-            </figcaption>
-          </figure>
-          <figure class="factory-item" tabindex="-1">
-            <img src="/images/factories/31.jpg" alt="" class="factory-img" loading="lazy" decoding="async">
-            <figcaption class="factory-caption">
-              <span class="factory-category-name">Logistics & Dispatch</span>
-            </figcaption>
-          </figure>
-        </div>
-
       </div>
+
+      <!-- Column 2: Master Visual Stage (Right) -->
+      <div class="factory-master-column">
+        <div class="factory-master-stage" id="factory-master-stage">
+          
+          <!-- Master Focal Image Viewport -->
+          <div class="factory-master-image-box" id="factory-master-image-box">
+            <img src="/images/factories/1.jpg" alt="Spinning & Yarn" class="factory-master-img" id="factory-master-img" />
+          </div>
+
+          <!-- Master Detail / Information Card -->
+          <div class="factory-master-caption-card">
+            <div class="master-caption-meta">
+              <h3 class="master-title" id="factory-master-title">Spinning &amp; Yarn</h3>
+            </div>
+            <p class="master-description" id="factory-master-desc">
+              State-of-the-art ring spinning and yarn preparation facilities delivering consistent count, tensile strength, and ultra-fine yarn uniformity for luxury fabrics.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
     </div>
   </section>
 
@@ -936,30 +884,29 @@
 
       <!-- Section Header -->
       <div class="contact-header">
-        <span class="contact-kicker">GLOBAL PRESENCE</span>
         <h2 class="contact-title">CONTACT US</h2>
       </div>
 
       <!-- Quick Location Selector Tabs -->
       <div class="contact-location-tabs" role="tablist" aria-label="Office Locations">
         <button type="button" class="location-tab is-active" data-target="india" role="tab" aria-selected="true" id="tab-india">
-          <span class="tab-index">01</span>
           <span class="tab-label">INDIA</span>
           <span class="tab-badge">HQ</span>
         </button>
         <button type="button" class="location-tab" data-target="usa" role="tab" aria-selected="false" id="tab-usa">
-          <span class="tab-index">02</span>
           <span class="tab-label">USA</span>
         </button>
         <button type="button" class="location-tab" data-target="china" role="tab" aria-selected="false" id="tab-china">
-          <span class="tab-index">03</span>
           <span class="tab-label">CHINA</span>
         </button>
       </div>
 
-      <!-- Interactive Golden World Map -->
-      <div class="contact-map-stage" aria-label="Interactive Golden World Map with NOVUS Locations">
+    </div>
+
+    <!-- Interactive Golden World Map (Edge to Edge Full Width) -->
+    <div class="contact-map-stage" aria-label="Interactive Golden World Map with NOVUS Locations">
         <div class="contact-map-viewport">
+          <img src="/images/world-map-golden.jpg" alt="NOVUS Global Office Locations" class="contact-map-base-img" loading="eager" />
           <svg class="contact-map-svg" viewBox="0 0 1400 700" preserveAspectRatio="xMidYMid meet" role="img" aria-label="World map showing Novus office locations in India, USA, and China">
             <defs>
               <!-- Golden Arcs Gradient -->
@@ -1077,6 +1024,8 @@
           </svg>
         </div>
       </div>
+
+    <div class="contact-container contact-container-bottom">
 
       <!-- Office Details Showcase (Synchronized with Map Selection) -->
       <div class="contact-details-showcase" aria-live="polite">
